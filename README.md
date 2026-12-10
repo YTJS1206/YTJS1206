@@ -2,7 +2,7 @@
 
 # Hi 👋 我是 杨田
 
-**`YTJS1206`** · Java 开发者
+**`YTJS1206`** · 正在学习 Java 的学生
 
 [![GitHub](https://img.shields.io/badge/GitHub-YTJS1206-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YTJS1206)
 [![Email](https://img.shields.io/badge/Email-310017847%40qq.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:310017847@qq.com)
@@ -35,7 +35,7 @@
 
 ---
 
-### GitHub
+### 📊 GitHub
 
 <div align="center">
 
