@@ -32,7 +32,21 @@
 
 ### 编程语言
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**在用**
+
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+
+**在学 / 待学**
+
+<img alt="Python" src="https://img.shields.io/badge/Python-6E7681?style=for-the-badge&logo=python&logoColor=white">
+<img alt="C" src="https://img.shields.io/badge/C-6E7681?style=for-the-badge&logo=c&logoColor=white">
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-6E7681?style=for-the-badge&logo=cplusplus&logoColor=white">
+<img alt="C#" src="https://img.shields.io/badge/C%23-6E7681?style=for-the-badge&logo=dotnet&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-6E7681?style=for-the-badge&logo=javascript&logoColor=white">
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-6E7681?style=for-the-badge&logo=html5&logoColor=white">
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-6E7681?style=for-the-badge&logo=css&logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-6E7681?style=for-the-badge&logo=mysql&logoColor=white">
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-6E7681?style=for-the-badge&logo=kotlin&logoColor=white">
 
 ---
 
