@@ -2,9 +2,9 @@
 
 # Hi 👋 我是 杨田
 
-**`ytsj1206`** · Java 开发者
+**`YTJS1206`** · Java 开发者
 
-[![GitHub](https://img.shields.io/badge/GitHub-ytsj1206-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ytsj1206)
+[![GitHub](https://img.shields.io/badge/GitHub-YTJS1206-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YTJS1206)
 [![Email](https://img.shields.io/badge/Email-310017847%40qq.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:310017847@qq.com)
 
 </div>
@@ -38,8 +38,8 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=ytsj1206&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" />
-<img height="160" src="https://streak-stats.demolab.com?user=ytsj1206&theme=tokyonight&hide_border=true&locale=zh_Hans" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=YTJS1206&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" />
+<img height="160" src="https://streak-stats.demolab.com?user=YTJS1206&theme=tokyonight&hide_border=true&locale=zh_Hans" />
 
 </div>
 
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=ytsj1206&label=访问量&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=YTJS1206&label=访问量&color=0e75b6&style=flat)
 
 <i>感谢来访，欢迎 Star ⭐ 我的项目</i>
 
