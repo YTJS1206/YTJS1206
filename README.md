@@ -35,7 +35,7 @@
 
 ---
 
-### 📊 GitHub
+### GitHub
 
 <div align="center">
 
