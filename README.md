@@ -12,17 +12,14 @@
 ---
 
 ### 🧑‍💻 关于我
-
-- 🌱 主要方向：**Java** 开发
-- 💻 日常系统：**Ubuntu** · **Windows** · **Android**
-- ⚡ 喜欢折腾手机端的 Linux 环境和小工具
-- 📫 找我：**310017847@qq.com**
+一个普通的学生
+我的邮箱：**310017847@qq.com**
 
 ---
 
 ### 🛠️ 技术栈
 
-**操作系统**
+**使用的操作系统**
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
