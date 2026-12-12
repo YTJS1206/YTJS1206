@@ -13,11 +13,11 @@
 
 ### 关于我
 
-我是学生，平时主要写 Java，做 Minecraft 服务端相关的东西：维护 Folia 的分支 YT-Folia，也会写服务端插件；最近在用 C# / WPF 写一个 Minecraft 启动器。
+我是学生，平时主要写 Java，做 Minecraft 服务端相关的东西：维护 Folia 的分支 YT-Folia，也会写服务端插件（YTtab 等）；最近在用 C# / WPF 写一个 Minecraft 启动器。
 
-做东西的习惯是先在自己的服务端上真跑一遍再发出来，所以 YT-Folia 的每个版本都实际启动验证过，Release 里直接附能用的 jar。
+做东西的习惯是先在自己的服务端上真跑一遍再发出来，所以 YT-Folia 和 YTtab 的每个版本都实际启动验证过，Release 里直接附能用的 jar。
 
-A student working on Minecraft server software in Java. I maintain YTFolia, a fork of PaperMC/Folia, and write server plugins. Everything is started and tested on a real server before it is published.
+A student working on Minecraft server software in Java. I maintain YTFolia, a fork of PaperMC/Folia, and write server plugins such as YTtab. Everything is started and tested on a real server before it is published.
 
 ---
 
@@ -39,6 +39,19 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 
 发布：https://github.com/YTJS1206/YT-Folia/releases
 
+**YTtab**：Minecraft Tab 列表插件，一个 jar 同时提供性能/区域占位符和自带的 Tab 显示。
+
+- 性能占位符：TPS、MSPT、Ping、内存、在线人数、运行时长、日期时间、世界名、欢迎语
+- 区域占位符：玩家所在区域的 MSPT、TPS、负载、区域编号（走 YTFoliaTab 接口）
+- 动画占位符：%yttab_animation:动画名%，按配置里的帧序列循环播放，支持 RGB 颜色
+- 自带显示：Tab 页头页脚、玩家列表名格式、侧边计分板、Boss 血条
+- 与 TAB 插件共存：检测到 TAB 时只注册占位符，/tab reload 后自动补注册
+- 支持 Paper / Folia / Leaves，1.21.1 到 26.3 单 jar，有中文版和英文版两个分支
+
+仓库：https://github.com/YTJS1206/YTtab
+
+发布：https://github.com/YTJS1206/YTtab/releases
+
 **YT-Launcher**：Minecraft 启动器，.NET 10 / WPF。代码主要由 AI 编程助手生成，由我审核、编译并实测。
 
 仓库：https://github.com/YTJS1206/YT-Launcher
@@ -59,7 +72,7 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-Java：服务端和插件（YT-Folia、各类 YT 插件）。
+Java：服务端和插件（YT-Folia、YTtab 等）。
 
 C#：YT-Launcher（.NET 10 / WPF）。
 
