@@ -13,11 +13,11 @@
 
 ### 关于我
 
-我是学生，平时主要写 Java，做 Minecraft 服务端相关的东西：维护 Folia 的分支 YT-Folia，也会写服务端插件（YTtab 等）；最近在用 C# / WPF 写一个 Minecraft 启动器。
+我是学生，平时主要写 Java，做 Minecraft 服务端相关的东西：维护 Folia 的分支 YT-Folia，也会写服务端插件（YTtab 等）；最近在用 C# / WPF 写一个 Minecraft 启动器，也在给 DeepSeek Harness 桌面端写插件。
 
 做东西的习惯是先在自己的服务端上真跑一遍再发出来，所以 YT-Folia 和 YTtab 的每个版本都实际启动验证过，Release 里直接附能用的 jar。
 
-A student working on Minecraft server software in Java. I maintain YTFolia, a fork of PaperMC/Folia, and write server plugins such as YTtab. Everything is started and tested on a real server before it is published.
+A student working on Minecraft server software in Java. I maintain YTFolia, a fork of PaperMC/Folia, write server plugins such as YTtab, and build desktop plugins for DeepSeek Harness. Everything is started and tested on a real server before it is published.
 
 ---
 
@@ -55,6 +55,14 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 **YT-Launcher**：Minecraft 启动器，.NET 10 / WPF。代码主要由 AI 编程助手生成，由我审核、编译并实测。
 
 仓库：https://github.com/YTJS1206/YT-Launcher
+
+**Deepy 插件**：给 DeepSeek Harness（DSH）桌面端写的插件，装在插件管理里直接用。
+
+- 余额显示：在输入框工具栏显示 DeepSeek 账户余额，点一下刷新
+- 彻底删除会话：会话右键菜单加「彻底删除会话」，日志送进 Windows 回收站，那一行立即从列表移除
+- 界面语言切到中文或英文时会自动跟着变
+
+仓库：https://github.com/YTJS1206/deepy-dsh-plugins
 
 ---
 
