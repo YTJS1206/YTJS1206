@@ -70,10 +70,6 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![HarmonyOS](https://img.shields.io/badge/HarmonyOS-000000?style=for-the-badge&logo=harmonyos&logoColor=white)
 
-### 使用的设备
-
-![Huawei Mate 40 Pro 5G](https://img.shields.io/badge/Huawei-Mate_40_Pro_5G-E60012?style=for-the-badge&logo=huawei&logoColor=white) ![Huawei Mate 30 5G](https://img.shields.io/badge/Huawei-Mate_30_5G-E60012?style=for-the-badge&logo=huawei&logoColor=white) ![Huawei MatePad Pro 2019 10.8](https://img.shields.io/badge/Huawei-MatePad_Pro_2019_10.8-E60012?style=for-the-badge&logo=huawei&logoColor=white) ![iPhone 13](https://img.shields.io/badge/Apple-iPhone_13-000000?style=for-the-badge&logo=apple&logoColor=white)
-
 ### 编程语言与技术栈
 
 **在用**
