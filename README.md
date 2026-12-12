@@ -78,15 +78,17 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 
 **在用**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 Java：服务端和插件（YT-Folia、YTtab 等）。
 
 C#：YT-Launcher（.NET 10 / WPF）。
 
+JavaScript：Deepy 插件（DeepSeek Harness 桌面端）。
+
 **在学 / 待学**
 
-![Python](https://img.shields.io/badge/Python-6E7681?style=for-the-badge&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-6E7681?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-6E7681?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-6E7681?style=for-the-badge&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-6E7681?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-6E7681?style=for-the-badge&logo=css&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-6E7681?style=for-the-badge&logo=mysql&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6E7681?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-6E7681?style=for-the-badge&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-6E7681?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-6E7681?style=for-the-badge&logo=cplusplus&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-6E7681?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-6E7681?style=for-the-badge&logo=css&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-6E7681?style=for-the-badge&logo=mysql&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6E7681?style=for-the-badge&logo=kotlin&logoColor=white)
 
 ---
 
