@@ -2,7 +2,7 @@
 
 # Hi 👋 我是 杨田
 
-**`YTJS1206`** · 正在学习 Java 的学生
+**YTJS1206** · 学生 · 主要折腾 Minecraft 服务端和插件
 
 [![GitHub](https://img.shields.io/badge/GitHub-YTJS1206-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YTJS1206)
 [![Email](https://img.shields.io/badge/Email-310017847%40qq.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:310017847@qq.com)
@@ -12,7 +12,36 @@
 ---
 
 ### 关于我
-一个普通的学生
+
+我是学生，平时主要写 Java，做 Minecraft 服务端相关的东西：维护 Folia 的分支 YT-Folia，也会写服务端插件；最近在用 C# / WPF 写一个 Minecraft 启动器。
+
+做东西的习惯是先在自己的服务端上真跑一遍再发出来，所以 YT-Folia 的每个版本都实际启动验证过，Release 里直接附能用的 jar。
+
+A student working on Minecraft server software in Java. I maintain YTFolia, a fork of PaperMC/Folia, and write server plugins. Everything is started and tested on a real server before it is published.
+
+---
+
+### 项目
+
+**YT-Folia**：PaperMC/Folia 的分支，把开服实际要用的东西补齐。
+
+- 服务端 GUI 修复：Players 面板、Avg tick(MSPT)、TPS 显示真实数据
+- 区域 MSPT：/regionmspt 动作栏 + 区域边界粒子 + YTFoliaTab 占位符接口
+- 生电机器：刷地毯机、破基岩机、无头活塞，可开关
+- 区域线程安全的 /save-all 与 /save-all flush
+- 恢复 23 条被上游禁用的原版指令，控制台执行自动排到区域线程
+- 精确出生点、/tick freeze、计分板跨区域解锁、世界卸载修复
+- 26.3 版另有 /plugins reload：不重启服务端重载所有插件
+
+1.21.11 与 26.3 两个版本，各有中文版和英文版，图标用 Folia 官方图标。
+
+仓库：https://github.com/YTJS1206/YT-Folia
+
+发布：https://github.com/YTJS1206/YT-Folia/releases
+
+**YT-Launcher**：Minecraft 启动器，.NET 10 / WPF。代码主要由 AI 编程助手生成，由我审核、编译并实测。
+
+仓库：https://github.com/YTJS1206/YT-Launcher
 
 ---
 
