@@ -62,7 +62,10 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 - 彻底删除会话：会话右键菜单加「彻底删除会话」，日志送进 Windows 回收站，那一行立即从列表移除
 - 界面语言切到中文或英文时会自动跟着变
 
-仓库：https://github.com/YTJS1206/deepy-dsh-plugins
+仓库：
+
+- https://github.com/YTJS1206/deepy-balance
+- https://github.com/YTJS1206/deepy-session-purger
 
 ---
 
