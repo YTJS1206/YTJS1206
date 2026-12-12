@@ -59,18 +59,22 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 ![Huawei MatePad Pro 2019 10.8](https://img.shields.io/badge/Huawei-MatePad_Pro_2019_10.8-E60012?style=for-the-badge&logo=huawei&logoColor=white)
 ![iPhone 13](https://img.shields.io/badge/Apple-iPhone_13-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-### 编程语言
+### 编程语言与技术栈
 
 **在用**
 
 <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+<img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
+
+Java：服务端和插件（YT-Folia、各类 YT 插件）。
+
+C#：YT-Launcher（.NET 10 / WPF）。
 
 **在学 / 待学**
 
 <img alt="Python" src="https://img.shields.io/badge/Python-6E7681?style=for-the-badge&logo=python&logoColor=white">
 <img alt="C" src="https://img.shields.io/badge/C-6E7681?style=for-the-badge&logo=c&logoColor=white">
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-6E7681?style=for-the-badge&logo=cplusplus&logoColor=white">
-<img alt="C#" src="https://img.shields.io/badge/C%23-6E7681?style=for-the-badge&logo=dotnet&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-6E7681?style=for-the-badge&logo=javascript&logoColor=white">
 <img alt="HTML5" src="https://img.shields.io/badge/HTML5-6E7681?style=for-the-badge&logo=html5&logoColor=white">
 <img alt="CSS3" src="https://img.shields.io/badge/CSS3-6E7681?style=for-the-badge&logo=css&logoColor=white">
