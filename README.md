@@ -47,24 +47,17 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 
 ### 使用的操作系统
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![HarmonyOS](https://img.shields.io/badge/HarmonyOS-000000?style=for-the-badge&logo=harmonyos&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![HarmonyOS](https://img.shields.io/badge/HarmonyOS-000000?style=for-the-badge&logo=harmonyos&logoColor=white)
 
 ### 使用的设备
 
-![Huawei Mate 40 Pro 5G](https://img.shields.io/badge/Huawei-Mate_40_Pro_5G-E60012?style=for-the-badge&logo=huawei&logoColor=white)
-![Huawei Mate 30 5G](https://img.shields.io/badge/Huawei-Mate_30_5G-E60012?style=for-the-badge&logo=huawei&logoColor=white)
-![Huawei MatePad Pro 2019 10.8](https://img.shields.io/badge/Huawei-MatePad_Pro_2019_10.8-E60012?style=for-the-badge&logo=huawei&logoColor=white)
-![iPhone 13](https://img.shields.io/badge/Apple-iPhone_13-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Huawei Mate 40 Pro 5G](https://img.shields.io/badge/Huawei-Mate_40_Pro_5G-E60012?style=for-the-badge&logo=huawei&logoColor=white) ![Huawei Mate 30 5G](https://img.shields.io/badge/Huawei-Mate_30_5G-E60012?style=for-the-badge&logo=huawei&logoColor=white) ![Huawei MatePad Pro 2019 10.8](https://img.shields.io/badge/Huawei-MatePad_Pro_2019_10.8-E60012?style=for-the-badge&logo=huawei&logoColor=white) ![iPhone 13](https://img.shields.io/badge/Apple-iPhone_13-000000?style=for-the-badge&logo=apple&logoColor=white)
 
 ### 编程语言与技术栈
 
 **在用**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 Java：服务端和插件（YT-Folia、各类 YT 插件）。
 
@@ -72,14 +65,7 @@ C#：YT-Launcher（.NET 10 / WPF）。
 
 **在学 / 待学**
 
-![Python](https://img.shields.io/badge/Python-6E7681?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-6E7681?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-6E7681?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-6E7681?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-6E7681?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-6E7681?style=for-the-badge&logo=css&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-6E7681?style=for-the-badge&logo=mysql&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-6E7681?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-6E7681?style=for-the-badge&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-6E7681?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-6E7681?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-6E7681?style=for-the-badge&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-6E7681?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-6E7681?style=for-the-badge&logo=css&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-6E7681?style=for-the-badge&logo=mysql&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6E7681?style=for-the-badge&logo=kotlin&logoColor=white)
 
 ---
 
