@@ -52,6 +52,14 @@ A student working on Minecraft server software in Java. I maintain YTFolia, a fo
 
 发布：https://github.com/YTJS1206/YTtab/releases
 
+**YTPanel**：开源的 Minecraft 服务器管理面板，以服务端插件/模组形式运行，支持 Paper、Leaves、Folia、Fabric、Forge、NeoForge 和 Pumpkin。
+
+- 网页端管理：仪表盘、玩家、存档、游戏规则、插件、地图、终端、日志和定时任务
+- 多服务器：在一个主面板中添加、导入和切换多个 YTPanel 服务端
+- 支持 MCP 接入，让 AI 助手可以直接管理服务器
+
+仓库：https://github.com/YTJS1206/YTPanel
+
 **YT-Launcher**：Minecraft 启动器，.NET 10 / WPF。代码主要由 AI 编程助手生成，由我审核、编译并实测。
 
 仓库：https://github.com/YTJS1206/YT-Launcher
